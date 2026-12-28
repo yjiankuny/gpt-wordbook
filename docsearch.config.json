@@ -1,9 +1,9 @@
 {
 	"index_name": "docs",
-	"allowed_domains": ["word.lovejade.cn"],
+	"allowed_domains": ["www.lovezy.win"],
 	"start_urls": [
 		{
-			"url": "https://word.lovejade.cn/"
+			"url": "https://www.lovezy.win/"
 		}
 	],
 	"selectors": {
