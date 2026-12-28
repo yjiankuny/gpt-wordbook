@@ -14,7 +14,7 @@ const buildProfile =
   process.env.WORDBOOK_BUILD_PROFILE === "release" ? "release" : "local";
 const isReleaseBuild = buildProfile === "release";
 const siteUrl = new URL(
-  process.env.PUBLIC_SITE_URL || "https://word.lovejade.cn/"
+  process.env.PUBLIC_SITE_URL || "https://www.lovezy.win/"
 ).toString();
 const contentSecurityPolicy = [
   "default-src 'self'",
@@ -22,7 +22,7 @@ const contentSecurityPolicy = [
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data: https:",
   "font-src 'self' data:",
-  `connect-src 'self' ${typesenseConfig.connectOrigin} https://typesense.yuxuanda.cn https://word.lovejade.cn https://www.google-analytics.com`,
+  `connect-src 'self' ${typesenseConfig.connectOrigin} https://typesense.yuxuanda.cn https://www.lovezy.win https://www.google-analytics.com`,
   "frame-src 'self' https:",
   "object-src 'none'",
   "base-uri 'self'",
@@ -77,29 +77,29 @@ export default defineConfig({
         {
           icon: "mastodon",
           label: "Mastodon",
-          href: "https://mastodon.social/@nicejade",
+          href: "https://www.lovezy.win",
         },
-        { icon: "telegram", label: "Telegram", href: "https://t.me/nicejade" },
+        { icon: "telegram", label: "Telegram", href: "https://t.me/lovezy" },
         {
           icon: "external",
           label: "清风明月轩",
-          href: "https://www.lovejade.cn/",
+          href: "https://www.lovezy.win/",
         },
         {
           icon: "youtube",
           label: "YouTube",
-          href: "https://www.youtube.com/@MarshalXuan",
+          href: "https://www.youtube.com/@lovezy",
         },
         {
           icon: "facebook",
           label: "Facebook",
-          href: "https://www.facebook.com/nice.jade.yang",
+          href: "https://www.facebook.com/lovezy",
         },
-        { icon: "x.com", label: "X", href: "https://x.com/MarshalXuan" },
+        { icon: "x.com", label: "X", href: "https://x.com/lovezy" },
         {
           icon: "github",
           label: "GitHub",
-          href: "https://github.com/nicejade/gpt-wordbook",
+          href: "https://github.com/lovezy/gpt-wordbook",
         },
       ],
       customCss: [
@@ -131,7 +131,7 @@ export default defineConfig({
           tag: "link",
           attrs: {
             rel: "canonical",
-            href: "https://word.lovejade.cn/",
+            href: "https://lovezy.win/",
           },
         },
         // Humans.txt
@@ -149,7 +149,7 @@ export default defineConfig({
           attrs: {
             rel: "alternate",
             hreflang: "zh-CN",
-            href: "https://word.lovejade.cn/",
+            href: "https://lovezy.win/",
           },
         },
         {
@@ -157,7 +157,7 @@ export default defineConfig({
           attrs: {
             rel: "alternate",
             hreflang: "x-default",
-            href: "https://word.lovejade.cn/",
+            href: "https://lovezy.win/",
           },
         },
         // 基础 SEO Meta 标签
@@ -188,7 +188,7 @@ export default defineConfig({
           tag: "meta",
           attrs: {
             name: "author",
-            content: "MarshalXuan",
+            content: "lovezy",
           },
         },
         {
@@ -239,21 +239,21 @@ export default defineConfig({
           tag: "meta",
           attrs: {
             name: "twitter:site",
-            content: "@MarshalXuan",
+            content: "@lovezy",
           },
         },
         {
           tag: "meta",
           attrs: {
             name: "twitter:creator",
-            content: "@MarshalXuan",
+            content: "@lovezy",
           },
         },
         {
           tag: "meta",
           attrs: {
             name: "twitter:title",
-            content: "智析单词书 | GPT Wordbook - AI 赋能的深度词汇学习平台",
+            content: "AI 赋能的深度词汇学习平台",
           },
         },
         {
@@ -261,14 +261,14 @@ export default defineConfig({
           attrs: {
             name: "twitter:description",
             content:
-              "智析单词书（GPT Wordbook）是 AI 驱动的深度英语词汇学习平台，精选 11000+ 核心词汇，利用 GPT 模型深度解析每个单词的词义、发音、例句、词根、词缀、同义词、反义词、文化内涵与使用场景，从理解本质出发构建长期记忆。",
+              "AI 驱动的深度英语词汇学习平台，精选 11000+ 核心词汇，利用 GPT 模型深度解析每个单词的词义、发音、例句、词根、词缀、同义词、反义词、文化内涵与使用场景，从理解本质出发构建长期记忆。",
           },
         },
         {
           tag: "meta",
           attrs: {
             name: "twitter:image",
-            content: "https://word.lovejade.cn/summary.png",
+            content: "https://lovezy.win/summary.png",
           },
         },
         {
@@ -276,7 +276,7 @@ export default defineConfig({
           attrs: {
             name: "twitter:image:alt",
             content:
-              "智析单词书 | GPT Wordbook - AI 赋能的深度词汇学习平台 预览图",
+              "AI 赋能的深度词汇学习平台 预览图",
           },
         },
         // Open Graph Meta 标签 (使用 property 而非 name)
@@ -291,21 +291,21 @@ export default defineConfig({
           tag: "meta",
           attrs: {
             property: "og:url",
-            content: "https://word.lovejade.cn/",
+            content: "https://lovezy.win/",
           },
         },
         {
           tag: "meta",
           attrs: {
             property: "og:site_name",
-            content: "智析单词书",
+            content: "AI单词书",
           },
         },
         {
           tag: "meta",
           attrs: {
             property: "og:title",
-            content: "智析单词书 | GPT Wordbook - AI 赋能的深度词汇学习平台",
+            content: "AI 赋能的深度词汇学习平台",
           },
         },
         {
@@ -313,14 +313,14 @@ export default defineConfig({
           attrs: {
             property: "og:description",
             content:
-              "智析单词书（GPT Wordbook）是 AI 驱动的深度英语词汇学习平台，精选 11000+ 核心词汇，利用 GPT 模型深度解析每个单词的词义、发音、例句、词根、词缀、同义词、反义词、文化内涵与使用场景，从理解本质出发构建长期记忆。",
+              " AI 驱动的深度英语词汇学习平台，精选 11000+ 核心词汇，利用 GPT 模型深度解析每个单词的词义、发音、例句、词根、词缀、同义词、反义词、文化内涵与使用场景，从理解本质出发构建长期记忆。",
           },
         },
         {
           tag: "meta",
           attrs: {
             property: "og:image",
-            content: "https://word.lovejade.cn/hero.png",
+            content: "https://lovezy.win/hero.png",
           },
         },
         {
@@ -342,7 +342,7 @@ export default defineConfig({
           attrs: {
             property: "og:image:alt",
             content:
-              "智析单词书 | GPT Wordbook - AI 赋能的深度词汇学习平台 预览图",
+              " AI 赋能的深度词汇学习平台 预览图",
           },
         },
         {
@@ -385,7 +385,7 @@ export default defineConfig({
           tag: "meta",
           attrs: {
             name: "apple-mobile-web-app-title",
-            content: "智析单词书",
+            content: "AI 单词汇",
           },
         },
         {
@@ -399,7 +399,7 @@ export default defineConfig({
           tag: "meta",
           attrs: {
             name: "application-name",
-            content: "智析单词书",
+            content: "AI 单词汇",
           },
         },
         {
@@ -447,10 +447,10 @@ export default defineConfig({
       },
     },
     ssr: {
-      noExternal: ["@zumer/snapdom"],
+      noExternal: ["@lovezy/snapdom"],
     },
     optimizeDeps: {
-      include: ["@zumer/snapdom"],
+      include: ["@lovezy/snapdom"],
     },
   },
 });
