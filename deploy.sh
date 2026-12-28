@@ -22,7 +22,7 @@ fi
 cd ./dist
 
 # Write the custom domain record.
-echo 'word.lovejade.cn' > CNAME
+echo 'www.lovezy.win' > CNAME
 
 git init
 git add -A
