@@ -27,7 +27,7 @@ const isCloudflarePagesBuild = process.env.CF_PAGES === "1";
 
 // ---- 站点 URL ----
 const siteUrl = new URL(
-  process.env.PUBLIC_SITE_URL || "https://word.lovejade.cn/"
+  process.env.PUBLIC_SITE_URL || "https://www.lovezy.win/"
 ).toString();
 
 // ---- 代理决策 ----
