@@ -72,7 +72,7 @@ export default defineConfig({
     svelte(),
     starlight({
       plugins: starlightPlugins,
-      title: "智析单词书",
+      title: "GPT Wordbook",
       social: [
         {
           icon: "mastodon",
@@ -82,7 +82,7 @@ export default defineConfig({
         { icon: "telegram", label: "Telegram", href: "https://t.me/lovezy" },
         {
           icon: "external",
-          label: "清风明月轩",
+          label: "GPT Wordbook",
           href: "https://www.lovezy.win/",
         },
         {
@@ -298,7 +298,7 @@ export default defineConfig({
           tag: "meta",
           attrs: {
             property: "og:site_name",
-            content: "AI单词书",
+            content: "GPT Wordbook",
           },
         },
         {
